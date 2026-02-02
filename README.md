@@ -16,7 +16,7 @@ I enjoy taking messy inputs (documents, text, images), structuring them into usa
 
 ---
 
-##  Highlight Projects
+##  My Projects
 -  **Legal Document Analyzer** — RAG-based document question-answering system  
 -  **Chat with Documents** — end-to-end pipeline for querying unstructured files  
 -  **Medical Diagnostic Tool** — dual-stage CNN for disease detection (research project)
