@@ -13,6 +13,7 @@ I enjoy taking messy inputs (documents, text, images), structuring them into usa
 - **Vector DBs:** Pinecone  
 - **Frameworks & Tools:** TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, OpenCV, Streamlit  
 - **Backend & Prototyping:** Flask, REST-style APIs, Git, VS Code  
+- **Data Visualization Tools:** Metabase, Tableau, Power BI, Apache NiFi
 
 ---
 
