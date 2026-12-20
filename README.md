@@ -25,11 +25,16 @@ I enjoy taking messy inputs (documents, text, images), structuring them into usa
 ---
 
 ##  What I’m Looking For
+Data Engineering roles where I can:
+- Build data pipelines for the ETL process.
+- Generate dashboards and get insights from the same
+- Engineer solutions for the database schema
+
 AI / ML engineering roles where I can:
 - Build and iterate on LLM-powered systems  
 - Work on real-world data pipelines and workflows  
 - Ship prototypes quickly and improve them continuously  
 
  **Contact:**  
-- Email: 21vedha07.2003@gmail.com  
+- Email: vedhasri703@gmail.com  
 - LinkedIn: www.linkedin.com/in/vedhasri-k-p-533930278
